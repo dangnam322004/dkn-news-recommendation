@@ -79,5 +79,3 @@ learning_rate = 1e-3
 num_epochs = 5
 negative_samples = 3
 ```
-
-Project Link: https://github.com/your-username/dkn-news-recommendation
